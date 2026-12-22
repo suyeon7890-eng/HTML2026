@@ -7,7 +7,7 @@
 </head>
 <body>
   <h1>레드향 주문하기</h1>
-  <form>
+  <form action="index.jsp">
     <fieldset>
       <legend>배송 정보</legend>
       <ul id="shipping">
@@ -23,7 +23,7 @@
         </li>
         <li>
           <label for="addr">배송 주소</label> 
-          <input type="text" id="addr" >
+          <input type="text" id="addr" required>
         </li>
         <li>
           <label for="mail">이메일</label>

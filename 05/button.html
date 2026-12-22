@@ -8,7 +8,7 @@
 <body>
   <h1>레드향 주문하기</h1>
   <div id="container">
-    <form>
+    <form action="index.jsp">
       <fieldset>
         <legend>상품 선택</legend>
         <p><b>주문할 상품을 선택해 주세요.</b></p>
@@ -74,10 +74,17 @@
                   모두 한꺼번에 지워 다른 내용을 입력할수 있게 유도 합니다.
         -->
       <div>
-        <input type="" value="주문하기">
-        <input type="" value="취소하기">
-      </div>        
+        <input type="submit" value="주문하기">
+        <input type="reset" value="취소하기">
+      </div>
+      <!--
+      위의 버튼은 무조건 form 태그 안에 입력
+      submit, reset은 딱 한 쌍씩만 사용 가능
+      -->        
     </form>
+
+    <input type="button" value="기능없는버튼">
+
   </div>
 </body>
 </html>

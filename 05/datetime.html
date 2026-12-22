@@ -37,11 +37,11 @@
 
     <!--예제. 3가지 형식의 날짜 입력하기 -->
     <h1>날짜 지정하기</h1>
-    <input type="">
-    <input type="">
-    <input type="">
+    <input type="date">
+    <input type="month">
+    <input type="week">
     <hr>
-
+      
     <!--
       시간 입력을 나타내는 type="time", type="datetime", type="datetime-local"
 
@@ -70,7 +70,7 @@
       - 예: 14:30, 09:15 같은 형식으로 '시:분' 을 선택할 수 있음.
       - 달력은 안 나오고 시간 선택 UI만 나옴.
     -->
-    <input type="">
+    <input type="time">
 
     <!-- 
       type="datetime-local":
@@ -78,7 +78,7 @@
       - 예: 2025-07-14 14:30 같은 형식으로 날짜와 시간을 한 번에 선택.
       - 'local'은 사용자의 로컬(브라우저) 기준으로 선택된다는 의미.
     -->
-    <input type="">
+    <input type="datetime-local">
 
     <hr> <!-- 위와 아래 내용을 구분해주는 가로선 (수평선) -->
 
@@ -105,7 +105,7 @@
 
       즉, 사용자는 2020년 2월 1일부터 2월 15일 사이의 날짜만 선택할 수 있음.
     -->
-    <input type="date" min="" max="">
+    <input type="date" min="2020-02-01" max="2020-02-15">
 
     <!-- 
       다시 type="time":
