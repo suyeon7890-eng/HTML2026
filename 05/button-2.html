@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta charset="UTF-8">
+	<title>웹 폼</title>
+</head>
+<body>
+	<!--
+		아무런 기능이 없는 기본 일반 버튼을 나타내는 type="button"
+		- type="button" 은 submit이나 reset버튼 과 같은 기능이 없고 오직 버튼 형태만 삽입합니다.
+		- 주로  버튼을 클릭해서 자바스크립트 언어의 함수를 호출할 때 쓰입니다.
+		- 기본 작성 문법
+				<input type="button" value="버튼에 표시할 텍스트">
+	-->
+	<!--예제. type="button" 을 사용해 [공지 창 열기] 버튼을 만들고, 이 버튼을 클릭하면 
+			  자바스크립트의 window객체의 open함수를 호출해 notice.html의 새로운 팝업창을 띄우는 예
+	-->
+	<form>
+    <input type="button" value="공지 창 열기" onclick="window.open('notice.html')">
+  </form>
+</body>
+</html>
