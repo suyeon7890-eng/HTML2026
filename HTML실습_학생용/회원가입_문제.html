@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>회원가입</title>
+
+  <!-- ▼▼▼ CSS는 완성되어 있습니다. 수정하지 마세요. ▼▼▼ -->
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      max-width: 520px;
+      margin: 40px auto;
+      padding: 32px;
+      background: #eef2f7;
+      color: #1f2937;
+      font-family: "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+      line-height: 1.6;
+    }
+    h1 { margin: 0; text-align: center; font-size: 28px; }
+    p  { margin: 4px 0 24px; text-align: center; color: #5b6472; }
+
+    fieldset {
+      margin: 0 0 20px;
+      padding: 12px 20px 20px;
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 10px;
+    }
+    legend { padding: 0 8px; font-weight: bold; color: #1d4ed8; }
+
+    label { display: block; margin-top: 12px; font-size: 15px; }
+    input, select, textarea {
+      display: block;
+      width: 100%;
+      margin-top: 4px;
+      padding: 10px 12px;
+      border: 1px solid #94a3b8;
+      border-radius: 6px;
+      background: #ffffff;
+      font: inherit;
+    }
+    textarea { height: 100px; resize: vertical; }
+    input:focus, select:focus, textarea:focus {
+      outline: 2px solid #1d4ed8;
+      border-color: #1d4ed8;
+    }
+
+    /* 라디오 버튼, 체크박스는 글자와 한 줄로 표시 */
+    input[type="radio"], input[type="checkbox"] {
+      display: inline-block;
+      width: auto;
+      margin: 0 4px 0 0;
+      vertical-align: middle;
+    }
+    input[type="radio"] + label, input[type="checkbox"] + label {
+      display: inline-block;
+      margin: 8px 16px 0 0;
+      vertical-align: middle;
+    }
+    input[type="radio"], input[type="checkbox"] { margin-top: 8px; }
+
+    button {
+      width: 100%;
+      margin-top: 12px;
+      padding: 12px;
+      border: 1px solid #1d4ed8;
+      border-radius: 6px;
+      background: #1d4ed8;
+      color: #ffffff;
+      font: inherit;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    button[type="reset"] { background: #ffffff; color: #1d4ed8; }
+  </style>
+  <!-- ▲▲▲ CSS 끝 ▲▲▲ -->
+</head>
+<body>
+
+  <!--
+  ============================================================
+   [실습 문제] 회원가입 양식 만들기
+  ============================================================
+   완성 화면을 보고 body 안에 HTML 태그를 작성하세요.
+
+   ■ 규칙
+     1. CSS는 수정하지 않습니다. class와 style 속성도 쓰지 않습니다.
+     2. 입력 요소마다 label을 하나씩 만들고,
+        label의 for 값과 입력 요소의 id 값을 똑같이 맞춥니다.
+     3. label을 먼저 쓰고 입력 요소를 씁니다.
+        단, 라디오 버튼과 체크박스는 input을 먼저, label을 바로 뒤에 씁니다.
+
+   ■ 사용할 태그
+     h1  p  form  fieldset  legend  label
+     input  select  option  textarea  button
+
+   ■ 작성 예시 (문제에 없는 항목입니다)
+     <label for="nickname">별명</label>
+     <input type="text" id="nickname" name="nickname">
+  ============================================================
+  -->
+
+
+  <!-- 문제 1. 가장 큰 제목 "회원가입"과
+               문단 "아래 정보를 입력해 주세요."를 작성하세요. -->
+  <h1>회원가입</h1>
+  <p>아래 정보를 입력해 주세요.</p>
+
+  <!-- 문제 2. form 태그를 작성하세요. (action="#", method="post")
+               문제 3 ~ 문제 7의 내용은 모두 이 form 안에 들어갑니다. -->
+    <form action="#" method="post">
+
+    <!-- 문제 3. fieldset으로 묶고, legend는 "기본 정보"로 하세요.
+
+         글자(label)     입력 종류    id와 name     추가 조건
+         ─────────────────────────────────────────────────────
+         아이디          text         userid        필수 입력, 안내 글자 "영문, 숫자 4~12자",
+                                                    최소 4자, 최대 12자
+         비밀번호        password     userpw        필수 입력
+         비밀번호 확인   password     userpw2       필수 입력
+         이름            text         username      필수 입력
+         이메일          email        email         안내 글자 "example@email.com"
+
+         힌트: required, placeholder, minlength, maxlength -->
+      <fieldset>
+        <legend>기본정보</legend>
+          <label for="userid">아이디</label>
+          <input type="text" id="userid" name="userid" placeholder="영문, 숫자 4~12자" minlength="4" maxlength="12" required>
+          <label for="userpw">비밀번호</label>
+          <input type="password" id="userpw" name="userpw" required>
+          <label for="userpw2">비밀번호 확인</label>
+          <input type="password" id="userpw2" name="userpw2" required>
+          <label for="username">이름</label>
+          <input type="text" id="username" name="username" required>
+          <label for="email">이메일</label>
+          <input type="email" id="email" name="email" placeholder="example@email.com">
+      </fieldset>
+
+
+    <!-- 문제 4. fieldset으로 묶고, legend는 "성별"로 하세요.
+         라디오 버튼 2개 중 하나만 선택되어야 합니다.
+
+         글자(label)     id           name          value
+         ─────────────────────────────────────────────────────
+         남성            male         gender        male
+         여성            female       gender        female
+
+         힌트: 하나만 선택되게 하려면 name 값이 서로 같아야 합니다. -->
+      <fieldset>
+        <legend>성별</legend>
+          <input type="radio" name="gender" value="male" id="male"> 
+          <label for="male">남성</label>
+          <input type="radio" name="gender" value="female" id="female">
+          <label for="female">여성</label>
+      </fieldset>
+      
+
+
+    <!-- 문제 5. fieldset으로 묶고, legend는 "관심 분야"로 하세요.
+         체크박스 3개이며, 여러 개를 선택할 수 있습니다.
+
+         글자(label)     id           name          value
+         ─────────────────────────────────────────────────────
+         HTML            html         interest      html
+         CSS             css          interest      css
+         JavaScript      js           interest      js
+
+         HTML은 처음부터 체크되어 있어야 합니다.   힌트: checked -->
+      <fieldset>
+        <legend>관심 분야</legend>
+          <input type="checkbox" id="html" name="interest" value="html" checked>
+          <label for="html">HTML</label>
+          <input type="checkbox" id="css" name="interest" value="css">
+          <label for="css">CSS</label>
+          <input type="checkbox" id="js" name="interest" value="js">
+          <label for="js">JavaScript</label>
+      </fieldset>      
+
+
+    <!-- 문제 6. fieldset으로 묶고, legend는 "추가 정보"로 하세요.
+
+         글자(label)     태그             id와 name    추가 조건
+         ─────────────────────────────────────────────────────
+         생년월일        input (date)     birth
+         거주 지역       select           region       아래 option 4개
+         자기소개        textarea         intro        안내 글자 "간단히 소개해 주세요."
+
+         option 글자(value):
+         선택하세요(빈 값 ""), 서울(seoul), 부산(busan), 기타(etc) -->
+      <fieldset>
+        <legend>추가 정보</legend>
+          <label for="birth">생년월일</label>
+          <input type="date" id="birth" name="birth">
+          <label for="region">거주 지역</label>
+          <select id="region" name="region">
+            <option value="" selected>선택하세요</option>
+            <option value="seoul">서울</option>
+            <option value="busan">부산</option>
+            <option value="etc">기타</option>
+          </select>
+          <label for="intro">자기소개</label>
+          <textarea id="intro" name="intro" placeholder="간단히 소개해 주세요."></textarea>
+      </fieldset>
+
+
+
+    <!-- 문제 7. 버튼 2개를 작성하세요.
+         "가입하기" : 양식을 제출하는 버튼   (type="submit")
+         "다시 쓰기" : 입력을 초기화하는 버튼 (type="reset") -->
+        <button type="submit">가입하기</button>
+        <button type="reset">다시 쓰기</button>
+    </form>
+
+  <!--
+  ============================================================
+   ■ 스스로 확인하기
+     [ ] 글자(label)를 클릭하면 해당 입력 칸이 선택되나요?
+     [ ] 비밀번호가 점으로 가려져 보이나요?
+     [ ] 성별은 하나만, 관심 분야는 여러 개 선택되나요?
+     [ ] 아이디를 비우고 "가입하기"를 누르면 경고가 나오나요?
+     [ ] "다시 쓰기"를 누르면 처음 상태로 돌아가나요?
+  ============================================================
+  -->
+
+</body>
+</html>

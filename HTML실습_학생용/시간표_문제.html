@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>수업 시간표</title>
+
+  <!-- ▼▼▼ CSS는 완성되어 있습니다. 수정하지 마세요. ▼▼▼ -->
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      max-width: 800px;
+      margin: 40px auto;
+      padding: 0 20px;
+      background: #eef2f7;
+      color: #1f2937;
+      font-family: "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+      line-height: 1.6;
+    }
+
+    h1 {
+      margin: 0;
+      text-align: center;
+      font-size: 28px;
+    }
+
+    p {
+      margin: 4px 0 24px;
+      text-align: center;
+      color: #5b6472;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      table-layout: fixed;
+      background: #ffffff;
+    }
+
+    caption {
+      padding-bottom: 10px;
+      font-size: 18px;
+      font-weight: bold;
+      color: #1d4ed8;
+    }
+
+    th,
+    td {
+      padding: 14px 8px;
+      border: 1px solid #94a3b8;
+      text-align: center;
+      vertical-align: middle;
+    }
+
+    thead th {
+      background: #1d4ed8;
+      color: #ffffff;
+    }
+
+    tbody th {
+      background: #dbe6fb;
+    }
+
+    td[rowspan] {
+      background: #e3f4e8;
+      font-weight: bold;
+    }
+
+    tbody td[colspan] {
+      background: #fdf0cf;
+      font-weight: bold;
+    }
+
+    tfoot th,
+    tfoot td {
+      background: #e5e7eb;
+    }
+  </style>
+  <!-- ▲▲▲ CSS 끝 ▲▲▲ -->
+</head>
+
+<body>
+
+  <!--
+  ============================================================
+   [실습 문제] 수업 시간표 만들기
+  ============================================================
+   완성 화면을 보고 body 안에 HTML 태그를 작성하세요.
+
+   ■ 규칙
+     1. CSS는 수정하지 않습니다. class와 style 속성도 쓰지 않습니다.
+     2. 제목 칸은 th, 내용 칸은 td로 작성합니다.
+     3. 이 표는 한 줄이 모두 6칸입니다. (시간 1칸 + 요일 5칸)
+
+   ■ 사용할 태그
+     h1  p  table  caption  thead  tbody  tfoot  tr  th  td
+
+   ■ 셀 합치기
+     rowspan="2"  : 아래쪽으로 2칸을 합칩니다. (세로)
+     colspan="2"  : 오른쪽으로 2칸을 합칩니다. (가로)
+     합쳐져서 없어진 칸의 td는 쓰지 않습니다.
+
+   ■ 작성 예시 (문제에 없는 내용입니다)
+     <tr>
+       <th>과일</th>
+       <td>사과</td>
+     </tr>
+  ============================================================
+  -->
+
+
+  <!-- 문제 1. 가장 큰 제목 "수업 시간표"와
+               문단 "이번 주 수업 일정입니다."를 작성하세요. -->
+  <h1>수업 시간표</h1>
+  <p>이번 주 수업 일정입니다.</p>
+
+  <!-- 문제 2. table 태그를 작성하고,
+               그 안에 표 제목(caption) "웹 개발 기초반"을 넣으세요.
+               문제 3 ~ 문제 7의 내용은 모두 이 table 안에 들어갑니다. -->
+  <table>
+    <caption>웹 개발 기초반</caption>
+
+    <!-- 문제 3. thead 안에 한 줄(tr)을 만들고, 제목 칸(th) 6개를 넣으세요.
+
+         시간 / 월 / 화 / 수 / 목 / 금 -->
+    <thead>
+      <tr>
+        <th>시간</th>
+        <th>월</th>
+        <th>화</th>
+        <th>수</th>
+        <th>목</th>
+        <th>금</th>
+      </tr>
+    </thead>
+
+    <!-- tbody를 만들고, 문제 4 ~ 문제 6의 줄(tr) 5개를 차례대로 넣으세요. -->
+    <tbody>
+
+
+      <!-- 문제 4. 1교시와 2교시 (세로로 합치기)
+           각 줄의 첫 칸(1교시, 2교시)은 th입니다.
+
+           요일    1교시         2교시
+           ─────────────────────────────────────
+           월      HTML          (1교시와 합침)
+           화      CSS           CSS 실습
+           수      HTML          (1교시와 합침)
+           목      CSS           CSS 실습
+           금      JavaScript    (1교시와 합침)
+
+           힌트: 2교시 줄에는 th 1개와 td 2개만 있으면 됩니다. -->
+      <tr>
+        <th>1교시</th>
+        <td rowspan="2">HTML</td>
+        <td>CSS</td>
+        <td rowspan="2">HTML</td>
+        <td>CSS</td>
+        <td rowspan="2">JavaScript</td>
+      </tr>
+      <tr>
+        <th>2교시</th>
+        <td>CSS 실습</td>
+        <td>CSS 실습</td>
+      </tr>
+
+      <!-- 문제 5. 점심시간 (가로로 합치기)
+           첫 칸은 th "점심"이고,
+           나머지 5칸을 하나로 합쳐 "점심시간"이라고 쓰세요. -->
+      <tr>
+        <th>점심</th>
+        <td colspan="5">점심시간</td>
+      </tr>
+
+      <!-- 문제 6. 3교시와 4교시 (스스로 해 보기)
+           각 줄의 첫 칸(3교시, 4교시)은 th입니다.
+
+           요일    3교시         4교시
+           ─────────────────────────────────────
+           월      Java          Java 실습
+           화      Java          Java 실습
+           수      SQL           SQL 실습
+           목      SQL           SQL 실습
+           금      프로젝트      (3교시와 합침) -->
+
+      <tr>
+        <th>3교시</th>
+        <td>Java</td>
+        <td>Java</td>
+        <td>SQL</td>
+        <td>SQL</td>
+        <td rowspan="2">프로젝트</td>
+      </tr>
+      <tr>
+        <th>4교시</th>
+        <td>Java 실습</td>
+        <td>Java 실습</td>
+        <td>SQL 실습</td>
+        <td>SQL 실습</td>
+      </tr>
+    </tbody>
+    <!-- 문제 7. tfoot 안에 한 줄을 만드세요.
+         첫 칸은 th "안내"이고,
+         나머지 5칸을 하나로 합쳐 "공휴일에는 수업이 없습니다."라고 쓰세요. -->
+    <tfoot>
+      <tr>
+        <th>안내</th>
+        <td colspan="5">공휴일에는 수업이 없습니다.</td>
+      </tr>
+    </tfoot>
+  </table>
+  <!--
+  ============================================================
+   ■ 스스로 확인하기
+     [ ] 표의 오른쪽 끝이 튀어나오거나 비지 않고 반듯한가요?
+     [ ] 월, 수, 금의 HTML과 JavaScript가 두 줄에 걸쳐 있나요?
+     [ ] 점심시간이 월요일부터 금요일까지 한 칸인가요?
+     [ ] 여는 태그마다 닫는 태그가 있나요?
+  ============================================================
+  -->
+
+</body>
+
+</html>

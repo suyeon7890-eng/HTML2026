@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>자기소개</title>
+
+  <!-- ▼▼▼ CSS는 완성되어 있습니다. 수정하지 마세요. ▼▼▼ -->
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      max-width: 640px;
+      margin: 40px auto;
+      padding: 0 20px 40px;
+      background: #eef2f7;
+      color: #1f2937;
+      font-family: "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+      line-height: 1.7;
+    }
+
+    h1 {
+      margin: 0;
+      text-align: center;
+      font-size: 28px;
+    }
+
+    h2 {
+      margin: 40px 0 12px;
+      padding-bottom: 6px;
+      border-bottom: 2px solid #1d4ed8;
+      font-size: 21px;
+      color: #1d4ed8;
+    }
+
+    p {
+      margin: 8px 0;
+    }
+
+    a {
+      color: #1d4ed8;
+    }
+
+    a:hover {
+      background: #dbe6fb;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+      margin: 16px auto;
+      border-radius: 10px;
+    }
+
+    ul,
+    ol {
+      margin: 0;
+      padding: 16px 20px 16px 44px;
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 10px;
+    }
+
+    li {
+      margin: 4px 0;
+    }
+
+    /* 목록 안의 목록 */
+    li ul {
+      padding: 0 0 0 24px;
+      border: 0;
+    }
+
+    /* 메뉴 */
+    nav ul {
+      display: flex;
+      justify-content: center;
+      gap: 32px;
+      margin-top: 16px;
+      padding: 10px;
+      list-style: none;
+    }
+
+    nav a {
+      font-weight: bold;
+      text-decoration: none;
+    }
+  </style>
+  <!-- ▲▲▲ CSS 끝 ▲▲▲ -->
+</head>
+
+<body>
+
+  <!--
+  ============================================================
+   [실습 문제] 자기소개 페이지 만들기
+  ============================================================
+   완성 화면을 보고 body 안에 HTML 태그를 작성하세요.
+
+   ■ 준비
+     profile.png와 busan.png를 이 HTML 파일과 같은 폴더에 넣으세요.
+
+   ■ 규칙
+     1. CSS는 수정하지 않습니다. class와 style 속성도 쓰지 않습니다.
+     2. 모든 img에는 그림을 설명하는 alt를 씁니다.
+     3. ul과 ol 바로 안에는 li만 넣습니다.
+
+   ■ 사용할 태그
+     h1  h2  p  nav  ul  ol  li  a  img
+
+   ■ 작성 예시 (문제에 없는 내용입니다)
+     <a href="https://www.example.com">예시 사이트</a>
+     <img src="cat.png" alt="고양이 사진" width="200">
+  ============================================================
+  -->
+
+
+  <!-- 문제 1. 가장 큰 제목 "홍길동의 자기소개"를 작성하세요. -->
+  <h1>홍길동의 자기소개</h1>
+
+
+  <!-- 문제 2. 메뉴 만들기 (페이지 안에서 이동하는 링크)
+               nav 안에 ul을 만들고, li 3개에 링크를 하나씩 넣으세요.
+
+         글자          이동할 곳(href)
+         ─────────────────────────────
+         소개          #about
+         취미          #hobby
+         연락처        #contact
+
+         힌트: href="#about"은 id가 about인 곳으로 이동합니다. -->
+  <nav>
+    <ul>
+      <li><a href="#about">소개</a></li>
+      <li><a href="#hobby">취미</a></li>
+      <li><a href="#contact">연락처</a></li>
+    </ul>
+  </nav>
+
+
+  <!-- 문제 3. 소개
+       (1) h2 제목 "소개"를 쓰고, id를 about으로 지정하세요.
+       (2) 이미지를 넣으세요.
+           파일: profile.png   설명(alt): 홍길동 프로필 그림   너비(width): 200
+       (3) 문단: 안녕하세요. 웹 개발을 배우고 있는 홍길동입니다. -->
+  <h2 id="about">소개</h2>
+  <img src="profile.png" alt="홍길동 프로필 그림" width="200">
+  <p>안녕하세요. 웹 개발을 배우고 있는 홍길동입니다.</p>
+
+  <!-- 문제 4. 취미 (순서가 없는 목록)
+       (1) h2 제목 "취미"를 쓰고, id를 hobby로 지정하세요.
+       (2) 아래 모양대로 목록을 만드세요.
+
+           • 독서
+           • 운동
+               ◦ 수영
+               ◦ 등산
+           • 여행
+
+         힌트: 안쪽 목록은 "운동" li를 닫기 전에 넣습니다. -->
+  <h2 id="hobby">취미</h2>
+  <ul>
+    <li>독서</li>
+    <li>운동
+      <ul>
+        <li>수영</li>
+        <li>등산</li>
+      </ul>
+    </li>
+    <li>여행</li>
+  </ul>
+
+  <!-- 문제 5. 올해 목표 (순서가 있는 목록)
+       (1) h2 제목 "올해 목표"를 쓰세요. (id 없음)
+       (2) 아래 모양대로 목록을 만드세요. 숫자는 직접 쓰지 않습니다.
+
+           1. HTML 익히기
+           2. CSS 익히기
+           3. 나만의 홈페이지 만들기 -->
+  <h2>올해 목표</h2>
+  <ol>
+    <li>HTML 익히기</li>
+    <li>CSS 익히기</li>
+    <li>나만의 홈페이지 만들기</li>
+  </ol>
+
+
+  <!-- 문제 6. 좋아하는 곳 (이미지에 링크 걸기)
+       (1) h2 제목 "좋아하는 곳"을 쓰세요. (id 없음)
+       (2) 이미지를 넣으세요.
+           파일: busan.png   설명(alt): 부산 바다 그림   너비(width): 400
+       (3) 이미지를 클릭하면 아래 주소가 새 탭에서 열리게 하세요.
+           https://ko.wikipedia.org/wiki/부산광역시
+
+         힌트: a 태그 안에 img를 넣습니다. 새 탭은 target="_blank" -->
+  <h2>좋아하는 곳</h2>
+  <a href="https://ko.wikipedia.org/wiki/부산광역시" target="_blank"><img src="busan.png" alt="부산 바다 그림" width="400"></a>
+
+
+  <!-- 문제 7. 연락처
+       (1) h2 제목 "연락처"를 쓰고, id를 contact로 지정하세요.
+       (2) ul을 만들고, li 2개에 링크를 하나씩 넣으세요.
+
+         글자              이동할 곳(href)                    조건
+         ─────────────────────────────────────────────────────────
+         이메일 보내기     mailto:hong@example.com
+         HTML 공부 사이트  https://developer.mozilla.org/ko/  새 탭에서 열기
+
+       (3) 문단을 만들고, 그 안에 "맨 위로" 링크를 넣으세요. (href="#") -->
+  <h2 id="contact">연락처</h2>
+  <ul>
+    <li><a href="mailto:hong@example.com">이메일 보내기</a></li>
+    <li><a href="https://developer.mozilla.org/ko/" target="_blank">HTML 공부 사이트</a></li>
+  </ul>
+
+  <p><a href="#">맨 위로</a></p>
+
+
+  <!--
+  ============================================================
+   ■ 스스로 확인하기
+     [ ] 이미지 2개가 모두 보이나요?
+     [ ] 메뉴를 클릭하면 해당 제목으로 이동하나요?
+     [ ] 수영과 등산이 "운동" 안쪽에 들어가 있나요?
+     [ ] 부산 그림을 클릭하면 새 탭이 열리나요?
+
+   ■ 다 했다면
+     이름, 취미, 목표를 자신의 내용으로 바꿔 보세요.
+  ============================================================
+  -->
+
+</body>
+
+</html>
